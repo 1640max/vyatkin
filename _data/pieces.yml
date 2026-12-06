@@ -1,5 +1,21 @@
 pieces:
-  - rewards:
+  - title: Лучший горох в городе
+    subtitle: Нежная комедия про наших матерей
+    year: 2021
+    age: 16
+    characters: 2
+    description: >
+      В этой пьесе взрослый мужчина будет по телефонной связи 60 минут слушать
+      мать. И если это не глубинная метафора жизни всего моего поколения,
+      то я просто не знаю, что может быть глубже.
+    client: null
+    client-link: null
+    productions:
+      - name: Театр Les Partisans, реж. Павел Зорин
+        link: https://uralcult.ru/hronika-festivalya-laquo-kolyada-plays-raquo-157304
+      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
+        link: https://valensio.com/peas
+    rewards:
       - name: Победитель конкурса драматургов «Евразия-2022»
         link: https://www.kolyada-theatre.ru/news/obyyavlen-spisok-pobediteley-xx-mezhdunarodnogo-konkursa-dramaturgov-evraziya-2022
       - name: Победитель конкурса по поддержке современной драматургии 2022
@@ -13,25 +29,24 @@ pieces:
     other:
       - name: Журнал «Драмтеатр» № 7. 2022. стр. 84
         link: https://dramteatr-zhurnal.ru/about/#book7_84
-    characters: 2
-    client: null
-    order: 7
     button-link: /assets/pieces/Лучший%20горох%20в%20городе%20Пётр%20Вяткин%202021.docx
-    subtitle: Нежная комедия про наших матерей
-    title: Лучший горох в городе
-    productions:
-      - name: Театр Les Partisans, реж. Павел Зорин
-        link: https://uralcult.ru/hronika-festivalya-laquo-kolyada-plays-raquo-157304
-      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
-        link: https://valensio.com/peas
-    client-link: null
-    description: >
-      В этой пьесе взрослый мужчина будет по телефонной связи 60 минут слушать
-      мать. И если это не глубинная метафора жизни всего моего поколения,
-      то я просто не знаю, что может быть глубже.
-    year: 2021
+    order: 7
+  - title: Одноместная канава
+    subtitle: Трагикомедия про острую необходимость немножко полежать в канаве
+    year: 2023
     age: 16
-  - rewards:
+    characters: 10
+    description: >
+      Виктор Груз лёг в канаву у дороги. Зачем? Когда он из неё вылезет? Что его
+      заставило так себя вести? Это всё очень интересует его невесту, его отца,
+      его соседку, его товарища по рабочей борьбе, его повара с работы, его
+      коллектора, его сестру, его начальника и даже местного новостного блогера.
+    client: null
+    client-link: null
+    productions: 
+      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
+        link: https://valensio.com/single-ditch
+    rewards:
       - name: Победитель конкурса новых комедий «Легкий жанр» 2024
         link: https://comedy.nnov.ru/legkij-zhanr-2024/
       - name: Лонг-лист конкурса драматургов «Евразия» 2024
@@ -47,49 +62,31 @@ pieces:
         link: https://vk.com/wall-2486849_19900
       - name: Читка в «Пятом театре» в Омске
         link: https://omskzdes.ru/culture/87830.html
-    characters: 10
-    client: null
-    order: 16
     button-link: /assets/pieces/Одноместная%20канава%20Пётр%20Вяткин%202023.docx
-    subtitle: Трагикомедия про острую необходимость немножко полежать в канаве
-    title: Одноместная канава
-    productions: 
-      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
-        link: https://valensio.com/single-ditch
-    client-link: null
-    description: >
-      Виктор Груз лёг в канаву у дороги. Зачем? Когда он из неё вылезет? Что его
-      заставило так себя вести? Это всё очень интересует его невесту, его отца,
-      его соседку, его товарища по рабочей борьбе, его повара с работы, его
-      коллектора, его сестру, его начальника и даже местного новостного блогера.
-    year: 2023
-    age: 16
-  - characters: 4
-    tags: ["для детей и подростков"]
-    client: null
-    order: 26
-    button-link: /assets/pieces/Ты%20будешь%20рабочим%20Пётр%20Вяткин%202026.docx
+    order: 16
+  - title: Ты будешь рабочим
     subtitle: Подростковая комедия про выбор в Выксе
-    title: Ты будешь рабочим
-    productions: null
-    client-link: null
+    year: 2026
+    age: 16
+    characters: 4
+    tags: ["для детей и подростков"]
     description: >
       Пьеса про десятиклассника, которого, вытащив из полицейского околотка, песочат два его родных дяди: работяга с завода и батюшка местной церкви. Дяди очень озабочены судьбой парня, они хотят спасти его будущее, а юный выксунец хочет, чтобы его спасли от матери, которая придёт с работы с минуты на минуту.
 
       Пьеса написана в рамках драматургической резиденции #пьеса_из_Выксы.
-    year: 2026
-    age: 16
+    client: null
+    client-link: null
+    productions: null
     rewards:
       - name: Шорт-лист конкурса драматургов «Евразия» 2026
         link: https://vk.ru/wall-592673_32563
-  - characters: 5
-    client: null
-    order: 25
-    button-link: /assets/pieces/Смертьбук.%20Пётр%20Вяткин%202025.docx
+    button-link: /assets/pieces/Ты%20будешь%20рабочим%20Пётр%20Вяткин%202026.docx
+    order: 26
+  - title: Смертьбук, или В контакте с мёртвыми
     subtitle: Скринкаст-комедия про чат с покойниками
-    title: Смертьбук, или В контакте с мёртвыми
-    productions: null
-    client-link: null
+    year: 2025
+    age: 18
+    characters: 5
     description: >
       Ирма и её взрослая дочь Ната отдыхают на курорте.<br>
       Ну как на курорте...<br>
@@ -106,17 +103,17 @@ pieces:
       Страх?<br>
       Ох... Я переживаю, как бы они там с ума не сошли с этими вашими нейросетками проклятыми...<br>
       Или полезными?
-    year: 2025
-    age: 18
-  - characters: 10
     client: null
-    order: 24
-    button-link: /assets/pieces/Соска.%20Пётр%20Вяткин%202025.docx
-    subtitle: Подростковая комедия про запретную любовь
-    title: Соска
-    tags: ["для детей и подростков"]
-    productions: null
     client-link: null
+    productions: null
+    button-link: /assets/pieces/Смертьбук.%20Пётр%20Вяткин%202025.docx
+    order: 25
+  - title: Соска
+    subtitle: Подростковая комедия про запретную любовь
+    year: 2025
+    age: 16
+    characters: 10
+    tags: ["для детей и подростков"]
     description: >
       Два десятиклассника провожают до дома молодую учительницу.<br>
       Она, правда, не в курсе.<br>
@@ -132,35 +129,20 @@ pieces:
       Насколько это вообще этично — влюбляться в молодых учительниц?<br>
       
       Трогательная пубертано-подростковая комедия, написанная каким-то образом совсем без мата, про любовь и борьбу.
-    year: 2025
-    age: 16
+    client: null
+    client-link: null
+    productions: null
     rewards:
       - name: Победитель конкурса драматургов «Евразия» 2026
         link: https://vk.com/wall-592673_32688
-  - rewards:
-      - name: Победитель в лаборатории ПЬесочница фестиваля Б'ART'O 2022
-        link: https://vk.com/@-207679976-pobediteli-festivalya-barto-2022
-      - name: Шорт-лист конкурса «Маленькая ремарка» 2023
-        link: https://remarka-drama.ru/plays#2023
-      - name: Шорт-лист конкурса «Читаем новую пьесу» 2023
-        link: http://teatr-koleso.ru/news/novosti_438.html
-      - name: Шорт-лист конкурса драматургов «Евразия» 2023
-        link: https://www.kolyada-theatre.ru/news/obyavleny-long-list-i-short-list-xxi-mezhdunarodnogo-konkursa-dramaturgov-evraziya
-      - name: Особо отмеченная на «Любимовке-2023»
-        link: https://lubimovka.art/library?festival=2023&program=3
-    characters: 8
-    client: null
-    order: 12
-    button-link: /assets/pieces/Едят%20ли%20ведьмы%20своих%20внуков%20Пётр%20Вяткин%202022.docx
+    button-link: /assets/pieces/Соска.%20Пётр%20Вяткин%202025.docx
+    order: 24
+  - title: Едят ли ведьмы своих внуков?
     subtitle: Страшная комедия для детей и их родителей
-    title: Едят ли ведьмы своих внуков?
+    year: 2022
+    age: 6
+    characters: 8
     tags: ["для детей и подростков"]
-    productions:
-      - name: Театральное Пространство Свободы, реж. Алексей Тетюев
-        link: https://vk.com/event226141982
-      - name: Театр кукол им. А.К. Брахмана, реж. Алексей Бурдыко
-        link: https://vk.com/teatrkukol22?w=wall-215917194_685
-    client-link: null
     description: >
       Косте 10 лет. Он попадает в логово ведьмы. Мрачной старой волшебницы.
       Страшной злой колдуньи.
@@ -176,16 +158,31 @@ pieces:
       Конфликт 10-летнего беззащитного мальчика и древней злющей ведьмы.
 
       Рекомендуется к просмотру бабушкам с внуками.
-    year: 2022
-    age: 6
-  - characters: 3
     client: null
-    order: 23
-    button-link: /assets/pieces/Воровать%20у%20богатого.%20Пётр%20Вяткин%202025.docx
-    subtitle: Философско-криминальная комедия про кражу со взломом
-    title: Воровать у богатого
-    productions: null
     client-link: null
+    productions:
+      - name: Театральное Пространство Свободы, реж. Алексей Тетюев
+        link: https://vk.com/event226141982
+      - name: Театр кукол им. А.К. Брахмана, реж. Алексей Бурдыко
+        link: https://vk.com/teatrkukol22?w=wall-215917194_685
+    rewards:
+      - name: Победитель в лаборатории ПЬесочница фестиваля Б'ART'O 2022
+        link: https://vk.com/@-207679976-pobediteli-festivalya-barto-2022
+      - name: Шорт-лист конкурса «Маленькая ремарка» 2023
+        link: https://remarka-drama.ru/plays#2023
+      - name: Шорт-лист конкурса «Читаем новую пьесу» 2023
+        link: http://teatr-koleso.ru/news/novosti_438.html
+      - name: Шорт-лист конкурса драматургов «Евразия» 2023
+        link: https://www.kolyada-theatre.ru/news/obyavleny-long-list-i-short-list-xxi-mezhdunarodnogo-konkursa-dramaturgov-evraziya
+      - name: Особо отмеченная на «Любимовке-2023»
+        link: https://lubimovka.art/library?festival=2023&program=3
+    button-link: /assets/pieces/Едят%20ли%20ведьмы%20своих%20внуков%20Пётр%20Вяткин%202022.docx
+    order: 12
+  - title: Воровать у богатого
+    subtitle: Философско-криминальная комедия про кражу со взломом
+    year: 2025
+    age: 16
+    characters: 3
     description: >
       Тёплой южной ночью в роскошный загородный дом малоизвестного олигарха влез человек в чёрном. Многоопытный сторож берёт грабителя на мушку в самый правильный момент — посередине гнусного акта воровства.<br>
       И тут грабитель начинает диалог.<br>
@@ -195,20 +192,17 @@ pieces:
       А не разговаривать с охранником.<br>
 
       Человечная мужская комедия в духе Гая Ричи про наиболее общее и сугубо частное.
-    year: 2025
-    age: 16
-  - rewards:
-      - name: Шорт-лист конкурса драматургов «Евразия» 2023
-        link: https://www.kolyada-theatre.ru/news/obyavleny-long-list-i-short-list-xxi-mezhdunarodnogo-konkursa-dramaturgov-evraziya
-    characters: 17
     client: null
-    order: 14
-    button-link: /assets/pieces/Любознательные%20человечки%20Пётр%20Вяткин%202023.docx
-    subtitle: Беспросветная комедия про каменный век
-    title: Любознательные человечки
-    tags: ["палеопьесы"]
-    productions: null
     client-link: null
+    productions: null
+    button-link: /assets/pieces/Воровать%20у%20богатого.%20Пётр%20Вяткин%202025.docx
+    order: 23
+  - title: Любознательные человечки
+    subtitle: Беспросветная комедия про каменный век
+    year: 2023
+    age: 16
+    characters: 17
+    tags: ["палеопьесы"]
     description: >
       Главный герой — обычный охотник-собиратель — кое-что собрал на охоте.
       Находка внезапная и загадочная.
@@ -218,23 +212,19 @@ pieces:
       Я надеюсь, изменится и жизнь всей планеты.
 
       Нашей.
-    year: 2023
-    age: 16
-  - rewards:
-      - name: Лонг-лист конкурса «ВнеDramЫ»
-        link: https://vk.com/wall-223664011_1907
-      - name: Лонг-лист конкурса драматургов «Евразия» 2025
-        link: https://vk.com/wall19162621_158757
-    characters: 2
     client: null
-    order: 22
-    button-link: /assets/pieces/С%20людьми%20внутри%20Пётр%20Вяткин%202024.docx
-    subtitle: Комедия для двоих о разводе и любви
-    title: С людьми внутри
-    productions:
-      - name: Лаборатория «Театр.Форма.Содержание», реж. Владимир Золотарь
-        link: https://vk.com/wall-223664011_3372
     client-link: null
+    productions: null
+    rewards:
+      - name: Шорт-лист конкурса драматургов «Евразия» 2023
+        link: https://www.kolyada-theatre.ru/news/obyavleny-long-list-i-short-list-xxi-mezhdunarodnogo-konkursa-dramaturgov-evraziya
+    button-link: /assets/pieces/Любознательные%20человечки%20Пётр%20Вяткин%202023.docx
+    order: 14
+  - title: С людьми внутри
+    subtitle: Комедия для двоих о разводе и любви
+    year: 2024
+    age: 18
+    characters: 2
     description: >
       Надя и Рома разводятся. Жизнь прожита, заявление подано, месяц прошёл, настал день «икс» — им нужно вместе прийти в ЗАГС и забрать свидетельство о разводе.<br>
       Либо нет.<br> 
@@ -246,77 +236,72 @@ pieces:
       Ситуация, конечно, невесёлая, а значит будет весело.
       Весело понаблюдать за драматической борьбой, за рождением нового из ветхих руин старого в потрёпаной временем аварийной комнате в сталинке.
       С людьми внутри.
-    year: 2024
-    age: 18
-  - rewards: null
-    characters: 3
     client: null
-    order: 2
-    button-link: /assets/pieces/Горилла%20разорвала%20чувака%20Пётр%20Вяткин%202018.docx
+    client-link: null
+    productions:
+      - name: Лаборатория «Театр.Форма.Содержание», реж. Владимир Золотарь
+        link: https://vk.com/wall-223664011_3372
+    rewards:
+      - name: Лонг-лист конкурса «ВнеDramЫ»
+        link: https://vk.com/wall-223664011_1907
+      - name: Лонг-лист конкурса драматургов «Евразия» 2025
+        link: https://vk.com/wall19162621_158757
+    button-link: /assets/pieces/С%20людьми%20внутри%20Пётр%20Вяткин%202024.docx
+    order: 22
+  - title: Горилла разорвала чувака в клочья на глазах у работницы дельфинария
     subtitle: Матерная комедия про зверушек
-    title: Горилла разорвала чувака в клочья на глазах у работницы дельфинария
+    year: 2018
+    age: 18
+    characters: 3
+    description: Чёрная комедия про то, как парень попал в вольер с гориллой.
+      Горилла агрессивная, а дверь, увы, заперта.
+    client: null
+    client-link: null
     productions:
       - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
         link: https://gorilla.valensio.com
       - name: Театр Les Partisans, реж. Павел Зорин
         link: https://oteatre.info/pesu-petra-vyatkina-v-izhevske/
-    client-link: null
-    description: Чёрная комедия про то, как парень попал в вольер с гориллой.
-      Горилла агрессивная, а дверь, увы, заперта.
-    year: 2018
-    age: 18
-  - rewards: null
-    button-text: Послушать в приложении МХТ (бесплатно)
-    characters: null
-    client: Мобильный художественный театр и Крокус Океанариум
-    order: 9
-    button-link: https://mobiletheater.io/#:~:text=%D0%A2%D0%90%D0%99%D0%9D%D0%90%20%D0%9D%D0%90%D0%A3%D0%A2%D0%98%D0%9B%D0%A3%D0%A1%D0%90
+    rewards: null
+    button-link: /assets/pieces/Горилла%20разорвала%20чувака%20Пётр%20Вяткин%202018.docx
+    order: 2
+  - title: Двадцать тысяч льё под водой
     subtitle: Приключенческий спектакль для прослушивания в океанариуме
-    title: Двадцать тысяч льё под водой
+    year: 2021
+    age: 12
+    characters: null
     tags: ["коммерческие"]
+    description: null
+    client: Мобильный художественный театр и Крокус Океанариум
+    client-link: https://mobiletheater.io/
     productions:
       - name: «Тайна Наутилуса», МХТ, реж. П. Вяткин
         link: https://oteatre.info/tajna-nautilusa/
-    client-link: https://mobiletheater.io/
-    description: null
+    rewards: null
+    button-text: Послушать в приложении МХТ (бесплатно)
+    button-link: https://mobiletheater.io/#:~:text=%D0%A2%D0%90%D0%99%D0%9D%D0%90%20%D0%9D%D0%90%D0%A3%D0%A2%D0%98%D0%9B%D0%A3%D0%A1%D0%90
+    order: 9
+  - title: Троллейбус желаний
+    subtitle: Аудиоспектакль для последнего троллейбуса
     year: 2021
     age: 12
-  - rewards: null
     characters: null
-    client: Импресарио Фёдор Елютин
-    order: 10
-    button-link: null
-    subtitle: Аудиоспектакль для последнего троллейбуса
-    title: Троллейбус желаний
     tags: ["коммерческие"]
+    description: null
+    client: Импресарио Фёдор Елютин
+    client-link: https://wowwowwow.ru/
     productions:
       - name: Музей Транспорта Москвы
         link: https://web.archive.org/web/20230924081112/https://mtmuseum.com/page24297285.html
-    client-link: https://wowwowwow.ru/
-    description: null
-    year: 2021
-    age: 12
-  - rewards:
-      - name: Лонг-лист фестиваля «Маленькая Ремарка» 2024
-        link: https://remarka-drama.ru/plays#2024
-      - name: Лонг-лист конкурса современной драматургии «Молодые люди» 2023
-        link: https://www.domaktera.ru/short-i-long-list-konkursa-sovremennoy-dramaturgii-dlya-detey-i-podrostkov-molodye-lyudi..html
-    other:
-      - name: Cборник пьес «Молодые люди» 2023
-        link: https://vk.com/wall-172051295_369
-    characters: 3
-    client: МИРА Центр в Суздале
-    order: 15
-    button-link: /assets/pieces/Сунгирские%20охотники%20Пётр%20Вяткин%202023.docx
+    rewards: null
+    button-link: null
+    order: 10
+  - title: Сунгирские охотники
     subtitle: Мамонтовая комедия для детей и их родителей
-    title: Сунгирские охотники
+    year: 2023
+    age: 6
+    characters: 3
     tags: ["для детей и подростков", "палеопьесы"]
-    productions:
-      - name: МИРА Центр, реж. П. Вяткин
-        link: https://myra.ru/sungir
-      - name: Пензенский областной драматический театр им. А. В. Луначарского, реж. Никита Кузин
-        link: https://penzateatr.ru/spectacles/default/view/id/138
-    client-link: https://myra.ru/
     description: >
       На ручье Сунгирь тридцать тысяч лет назад жили люди. Такие же люди,
       как мы, только без телефонов, спальных районов и очередей и одеты чуть
@@ -329,35 +314,42 @@ pieces:
       «шерстистых мамонтов» и чем обычно заканчивается встреча с таким зверем.
 
       P.S. В конце концов всё будет нормально, но согласитесь, звучит волнительно!
-    year: 2023
-    age: 6
-  - rewards: null
-    characters: null
-    client: Яндекс Go
-    order: 18
-    button-link: null
+    client: МИРА Центр в Суздале
+    client-link: https://myra.ru/
+    productions:
+      - name: МИРА Центр, реж. П. Вяткин
+        link: https://myra.ru/sungir
+      - name: Пензенский областной драматический театр им. А. В. Луначарского, реж. Никита Кузин
+        link: https://penzateatr.ru/spectacles/default/view/id/138
+    rewards:
+      - name: Лонг-лист фестиваля «Маленькая Ремарка» 2024
+        link: https://remarka-drama.ru/plays#2024
+      - name: Лонг-лист конкурса современной драматургии «Молодые люди» 2023
+        link: https://www.domaktera.ru/short-i-long-list-konkursa-sovremennoy-dramaturgii-dlya-detey-i-podrostkov-molodye-lyudi..html
+    other:
+      - name: Cборник пьес «Молодые люди» 2023
+        link: https://vk.com/wall-172051295_369
+    button-link: /assets/pieces/Сунгирские%20охотники%20Пётр%20Вяткин%202023.docx
+    order: 15
+  - title: Приятного аппетита, Земляне!
     subtitle: Комедийная монодрама для аудио-гастрономического ивента
-    title: Приятного аппетита, Земляне!
-    tags: ["коммерческие"]
-    productions: null
-    client-link: null
-    description: null
     year: 2023
     age: 16
-  - rewards:
-      - name: Лонг-лист конкурса «Маленькая ремарка» 2023
-        link: https://vk.com/wall-49351988_680
-      - name: Лонг-лист конкурса драматургии «Исходное событие — XXI Век»
-        link: https://isobytie.tilda.ws/2022#rec532848663
-    characters: 2
-    client: null
-    order: 11
-    button-link: /assets/pieces/Дачный%20дроид%20Пётр%20Вяткин%202022.docx
-    subtitle: Комедийная монодрама для опытного актёра и робопса
-    title: Дачный дроид
-    tags: ["для детей и подростков"]
-    productions: null
+    characters: null
+    tags: ["коммерческие"]
+    description: null
+    client: Яндекс Go
     client-link: null
+    productions: null
+    rewards: null
+    button-link: null
+    order: 18
+  - title: Дачный дроид
+    subtitle: Комедийная монодрама для опытного актёра и робопса
+    year: 2022
+    age: 6
+    characters: 2
+    tags: ["для детей и подростков"]
     description: >
       К деду на загородный участок свалилась ракета из космоса — курьерская
       доставка межпланетных посылок. Из посылки к нему выпрыгивает робопёс
@@ -366,16 +358,21 @@ pieces:
       сад?!
 
       Ироническая комедия про наших дедушек.
-    year: 2022
-    age: 6
-  - rewards: null
-    characters: 5
     client: null
-    order: 21
-    button-link: /assets/pieces/Крокодил-каякер%20путешественник%20во%20времени%20Пётр%20Вяткин%202024.docx
-    subtitle: Недетская комедия про говорящее пресмыкающееся
-    title: Крокодил-каякер путешественник во времени
     client-link: null
+    productions: null
+    rewards:
+      - name: Лонг-лист конкурса «Маленькая ремарка» 2023
+        link: https://vk.com/wall-49351988_680
+      - name: Лонг-лист конкурса драматургии «Исходное событие — XXI Век»
+        link: https://isobytie.tilda.ws/2022#rec532848663
+    button-link: /assets/pieces/Дачный%20дроид%20Пётр%20Вяткин%202022.docx
+    order: 11
+  - title: Крокодил-каякер путешественник во времени
+    subtitle: Недетская комедия про говорящее пресмыкающееся
+    year: 2024
+    age: 16
+    characters: 5
     description: >
       Москва-река катит свои холодные воды через сварившийся в летнем зное город. А вместе с водами катит река и крокодила-каякера — путешественника во времени!
 
@@ -386,75 +383,67 @@ pieces:
       А крокодил-каякер, не останавливаясь ни на секунду, целенаправленно гонит свой каяк по реке Москве: от Серебряного бора до самого центра. Там крокодила ждёт его цель. Его миссия. Его судьба.
 
       «Крокодил-каякер путешественник во времени» — cлегка придурковатая яркая музыкальная комедия про любовь и несправедливость, с кривой символикой, псевдоисторическими намёками и лёгкой обнажёнкой.
-    year: 2024
-    age: 16
-  - rewards: null
-    characters: 4
     client: null
-    order: 8
-    button-link: /assets/pieces/Туть%20Господь%20Пётр%20Вяткин%202021.docx
-    subtitle: Пародийная комедия для атеистов и колеблющихся
-    title: Туть Господь
-    productions: null
     client-link: null
+    rewards: null
+    button-link: /assets/pieces/Крокодил-каякер%20путешественник%20во%20времени%20Пётр%20Вяткин%202024.docx
+    order: 21
+  - title: Туть Господь
+    subtitle: Пародийная комедия для атеистов и колеблющихся
+    year: 2021
+    age: 18
+    characters: 4
     description: В гостях у знаменитого блогера сам творец. Туть настроен серьёзно.
       Туть будет задавать вопросы. Как всегда, самые чёткие вопросы, самые
       ловкие, самые неудобные, колкие вопросы. Туть их все задаст. Бог ответит.
-    year: 2021
-    age: 18
-  - rewards: null
-    button-text: Послушать в приложении МХТ (бесплатно)
-    characters: null
-    client: Мобильный художественный театр и Театр им. Маяковского
-    order: 17
-    button-link: https://mobiletheater.io/#:~:text=ДВАДЦАТЬ%20ТРЕТИЙ%20ГОД
+    client: null
+    client-link: null
+    productions: null
+    rewards: null
+    button-link: /assets/pieces/Туть%20Господь%20Пётр%20Вяткин%202021.docx
+    order: 8
+  - title: Двадцать третий год
     subtitle: Пьеса-променад для прогулки по Москве 2023 и 1923 годов.
-    title: Двадцать третий год
+    year: 2023
+    age: 12
+    characters: null
     tags: ["коммерческие"]
+    description: null
+    client: Мобильный художественный театр и Театр им. Маяковского
+    client-link: https://mobiletheater.io
     productions:
       - name: МХТ, «Двадцать третий год. Маяковка и окрестности»
         link: https://oteatre.info/volkostrelov-i-artisty-mayakovki/
-    client-link: https://mobiletheater.io
-    description: null
-    year: 2023
-    age: 12
-  - rewards:
-      - name: Финал конкурса «Московские истории» 2022 театра Моссовета
-        link: https://mossoveta.ru/about/news/2022/35571/
-    characters: 19
-    client: null
-    order: 5
-    button-link: /assets/pieces/Динозавры%20Москвы%20и%20Московской%20области%20Пётр%20Вяткин%202020.docx
+    rewards: null
+    button-text: Послушать в приложении МХТ (бесплатно)
+    button-link: https://mobiletheater.io/#:~:text=ДВАДЦАТЬ%20ТРЕТИЙ%20ГОД
+    order: 17
+  - title: Динозавры Москвы и Московской области
     subtitle: Пьеса для теневого спектакля-комикса
-    title: Динозавры Москвы и Московской области
+    year: 2020
+    age: 12
+    characters: 19
     tags: ["для детей и подростков", "палеопьесы"]
-    productions:
-      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
-        link: https://valensio.com/dino
-    client-link: null
     description: >
       Андрюша — москвич мезозойской эры — целурозавр.
 
       Ему кажется, что он всю жизнь занимался какой-то ерундой. Глеб, например, — профессиональный хищник, Алик — самый горячий самец в центральном округе, а Андрюша — простой падальщик. Чтобы показать, чего он стоит, Андрюша совершает опасное путешествие в далёкий город Московской области — Коломну, и возвращается оттуда совсем другим человеком. Ну то есть динозавром.
-    year: 2020
-    age: 12
-  - rewards:
-      - name: Шорт-лист конкурса драматургов «Евразия» 2026
-        link: https://vk.ru/wall-592673_32563
-      - name: Лонг-лист конкурса современной драматургии «Молодые люди» 2024
-        link: https://www.domaktera.ru/rady-predstavit-vam-short-i-long-list-vi-vserossiyskogo-konkursa-sovremennoy-dramaturgii-dlya-detey.html
-      - name: Особо отмеченная на «Любимовке-2024»
-        link: https://www.lubimovka.art/news/176
-      - name: Шорт-лист конкурса «Маленькая ремарка» 2025
-        link: https://remarka-drama.ru/news/sort-list-malenkaia-remarka-2025
-    characters: 9
     client: null
-    order: 20
-    button-link: /assets/pieces/Пермь в пермь Пётр Вяткин 2024.docx
-    subtitle: Палеокомедия про звероящеров для детей и их родителей
-    title: Пермь в пермь
-    tags: ["для детей и подростков", "палеопьесы"]
     client-link: null
+    productions:
+      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
+        link: https://valensio.com/dino
+    rewards:
+      - name: Финал конкурса «Московские истории» 2022 театра Моссовета
+        link: https://mossoveta.ru/about/news/2022/35571/
+    button-link: /assets/pieces/Динозавры%20Москвы%20и%20Московской%20области%20Пётр%20Вяткин%202020.docx
+    order: 5
+  - title: Пермь в пермь
+    subtitle: Палеокомедия про звероящеров для детей и их родителей
+    year: 2024
+    age: 6
+    characters: 9
+    tags: ["для детей и подростков", "палеопьесы"]
     description: >
       Лёня Рогов и Володя Очёрский подружились.
 
@@ -481,69 +470,76 @@ pieces:
 
 
       Весёлая история про вражду и про дружбу наших предков звероящеров, живших в пригороде Перми аж за 27 миллионов лет до появления первых динозавров.
-    year: 2024
-    age: 6
-  - rewards: null
-    characters: 8
     client: null
-    order: 13
-    button-link: /assets/pieces/Пастельная%20сцена%20Пётр%20Вяткин%202022.docx
-    subtitle: Интерактивная комедия про первую любовь
-    title: Пастельная сцена
-    productions: null
     client-link: null
+    rewards:
+      - name: Шорт-лист конкурса драматургов «Евразия» 2026
+        link: https://vk.ru/wall-592673_32563
+      - name: Лонг-лист конкурса современной драматургии «Молодые люди» 2024
+        link: https://www.domaktera.ru/rady-predstavit-vam-short-i-long-list-vi-vserossiyskogo-konkursa-sovremennoy-dramaturgii-dlya-detey.html
+      - name: Особо отмеченная на «Любимовке-2024»
+        link: https://www.lubimovka.art/news/176
+      - name: Шорт-лист конкурса «Маленькая ремарка» 2025
+        link: https://remarka-drama.ru/news/sort-list-malenkaia-remarka-2025
+    button-link: /assets/pieces/Пермь в пермь Пётр Вяткин 2024.docx
+    order: 20
+  - title: Пастельная сцена
+    subtitle: Интерактивная комедия про первую любовь
+    year: 2022
+    age: 18
+    characters: 8
     description: >
       Лёва и Ксюша — влюблённые друг в друга застенчивые симпатичные подростки
       в острой фазе полового созревания. У Лёвы никого нет дома. Сегодня они
       с Ксюшей будут вместе. Всю ночь. В первый раз.
 
       Получится ли у них всё, что они запланировали, решит голосование.
-    year: 2022
-    age: 18
-  - rewards: null
-    characters: 4
     client: null
-    order: 1
-    button-link: /assets/pieces/Я%20перестаю%20дышать%20Пётр%20Вяткин%202018.docx
-    subtitle: Трагикомедия про театральных критиков
-    title: Я перестаю дышать
-    productions:
-      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
-        link: https://valensio.com/breathe
     client-link: null
+    productions: null
+    rewards: null
+    button-link: /assets/pieces/Пастельная%20сцена%20Пётр%20Вяткин%202022.docx
+    order: 13
+  - title: Я перестаю дышать
+    subtitle: Трагикомедия про театральных критиков
+    year: 2018
+    age: 16
+    characters: 4
     description: >
       Три критика с принципиально разными взглядами на театр должны у нас
       на глазах решить: кто из них достоин жить, а кто умрёт. А всё из-за
       сумасшедшего, но безусловно гениального режиссёра.
-    year: 2018
-    age: 16
-  - rewards:
-      - name: Лонг-лист Волошинского конкурса «Жизнь в основном проиграна» 2022
-        link: https://vk.com/wall-3699217_1494
-    characters: 4
     client: null
-    order: 3
-    button-link: /assets/pieces/Волга-матушка%20Пётр%20Вяткин%202019.docx
-    subtitle: Роуд-драма о любви к семье, родине и котикам
-    title: Волга-матушка
-    productions: null
     client-link: null
+    productions:
+      - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
+        link: https://valensio.com/breathe
+    rewards: null
+    button-link: /assets/pieces/Я%20перестаю%20дышать%20Пётр%20Вяткин%202018.docx
+    order: 1
+  - title: Волга-матушка
+    subtitle: Роуд-драма о любви к семье, родине и котикам
+    year: 2019
+    age: 16
+    characters: 4
     description: Семён едет на своей Волге из Волгограда в Волжский, наслаждаясь
       видами Волги и подвозя по дороге то своего брата до его дома,
       то симпатичную незнакомку до ветеринарной клиники. Во всех этих
       передвижениях незримо участвует Матушка. Волга Матушка. Его Мать. Его
       Родина.
+    client: null
+    client-link: null
+    productions: null
+    rewards:
+      - name: Лонг-лист Волошинского конкурса «Жизнь в основном проиграна» 2022
+        link: https://vk.com/wall-3699217_1494
+    button-link: /assets/pieces/Волга-матушка%20Пётр%20Вяткин%202019.docx
+    order: 3
+  - title: Орки
+    subtitle: Ситком про орков
     year: 2019
     age: 16
-  - rewards: null
     characters: 8
-    client: null
-    order: 4
-    button-link: /assets/pieces/Орки%20Пётр%20Вяткин%202019.docx
-    subtitle: Ситком про орков
-    title: Орки
-    productions: null
-    client-link: null
     description: >
       Предупреждение.
       
@@ -556,17 +552,17 @@ pieces:
       Нам не интересны герои, разрубающие орков мечами. Нам интересны именно орки. Кто они? Чем они живут? О чём думают? Чем они заняты в свободное от войн время?
 
       Пьеса повествует о нескольких орочьих женщинах, ждущих возвращения своих мужей с фронта.
-    year: 2019
-    age: 16
-  - rewards: null
-    characters: 28
     client: null
-    order: 6
-    button-link: /assets/pieces/Сдохнуть%20в%20Кукляндии%20Пётр%20Вяткин%202020.docx
-    subtitle: Матерная комедия для театра кукол
-    title: Сдохнуть в Кукляндии
-    productions: null
     client-link: null
+    productions: null
+    rewards: null
+    button-link: /assets/pieces/Орки%20Пётр%20Вяткин%202019.docx
+    order: 4
+  - title: Сдохнуть в Кукляндии
+    subtitle: Матерная комедия для театра кукол
+    year: 2020
+    age: 18
+    characters: 28
     description: >
       <a class="link" href="/assets/pieces/Сдохнуть%20в%20Кукляндии,%20версия%20без%20мата%20Пётр%20Вяткин%202020.docx">Скачать версию без мата</a>
 
@@ -580,23 +576,28 @@ pieces:
       Добро пожаловать в Кукляндию!
 
       Чёрная комедия для тех, кто детские театры (в плохом смысле этого слова) на дух не переносит.
-    year: 2020
-    age: 18
-  - rewards: null
-    characters: null
-    client: Центр театрального мастерства в Нижнем Новгороде
-    order: 19
-    button-link: null
+    client: null
+    client-link: null
+    productions: null
+    rewards: null
+    button-link: /assets/pieces/Сдохнуть%20в%20Кукляндии%20Пётр%20Вяткин%202020.docx
+    order: 6
+  - title: Тайна старого дома
     subtitle: Волшебная драма для спектакля-бродилки (в двух частях)
-    title: Тайна старого дома
+    year: 2023
+    age: 0
+
+    characters: null
     tags: ["коммерческие"]
+    description: null
+    client: Центр театрального мастерства в Нижнем Новгороде
+    client-link: https://ctm-nn.ru/
     productions:
       - name: «Тайна старого дома», ЦТМ, реж. А. Никитина, И. Хуснуллин
         link: https://ctm-nn.ru/repertuar/%D1%82%D0%B0%D0%B9%D0%BD%D0%B0-%D1%81%D1%82%D0%B0%D1%80%D0%BE%D0%B3%D0%BE-%D0%B4%D0%BE%D0%BC%D0%B0/
       - name: «Тайна старого дома. Часть 2», ЦТМ, реж. Владимир Золотарь
         # Замени потом ссылку на их сайт:
         link: https://vk.com/ctm_teatr?w=wall-120280740_10164
-    client-link: https://ctm-nn.ru/
-    description: null
-    year: 2023
-    age: 0
+    rewards: null
+    button-link: null
+    order: 19
