@@ -16,11 +16,11 @@ pieces:
       - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
         link: https://valensio.com/peas
     rewards:
-      - name: Победитель конкурса драматургов «Евразия-2022»
+      - name: Победитель конкурса драматургов «Евразия» 2022
         link: https://www.kolyada-theatre.ru/news/obyyavlen-spisok-pobediteley-xx-mezhdunarodnogo-konkursa-dramaturgov-evraziya-2022
       - name: Победитель конкурса по поддержке современной драматургии 2022
-        link: https://konkurs.rcfoundation.ru/public/application/item?id=a096980e-e6db-4aa2-883d-639733c2e1b2&ysclid=lr69e4udm4637290333
-      - name: Победитель конкурса драматургии «Исходное событие — XXI век» — 2022
+        link: https://konkurs.rcfoundation.ru/public/application/item?id=a096980e-e6db-4aa2-883d-639733c2e1b2
+      - name: Победитель конкурса драматургии «Исходное событие — XXI век» 2022
         link: https://isobytie.tilda.ws/2022#rec199335944
       - name: Лонг-лист драматического конкурса «СВОЙ» 2023
         link: https://svoy.ompural.ru/dramcontest.php?year=2023
@@ -31,6 +31,7 @@ pieces:
         link: https://dramteatr-zhurnal.ru/about/#book7_84
     button-link: /assets/pieces/Лучший%20горох%20в%20городе%20Пётр%20Вяткин%202021.docx
     order: 7
+
   - title: Одноместная канава
     subtitle: Трагикомедия про острую необходимость немножко полежать в канаве
     year: 2023
@@ -43,7 +44,7 @@ pieces:
       коллектора, его сестру, его начальника и даже местного новостного блогера.
     client: null
     client-link: null
-    productions: 
+    productions:
       - name: Театр им. Алехандро Валенсио, реж. П. Вяткин
         link: https://valensio.com/single-ditch
     rewards:
@@ -64,6 +65,7 @@ pieces:
         link: https://omskzdes.ru/culture/87830.html
     button-link: /assets/pieces/Одноместная%20канава%20Пётр%20Вяткин%202023.docx
     order: 16
+
   - title: Ты будешь рабочим
     subtitle: Подростковая комедия про выбор в Выксе
     year: 2026
@@ -82,6 +84,7 @@ pieces:
         link: https://vk.ru/wall-592673_32563
     button-link: /assets/pieces/Ты%20будешь%20рабочим%20Пётр%20Вяткин%202026.docx
     order: 26
+
   - title: Смертьбук, или В контакте с мёртвыми
     subtitle: Скринкаст-комедия про чат с покойниками
     year: 2025
@@ -106,8 +109,10 @@ pieces:
     client: null
     client-link: null
     productions: null
+    rewards: null
     button-link: /assets/pieces/Смертьбук.%20Пётр%20Вяткин%202025.docx
     order: 25
+
   - title: Соска
     subtitle: Подростковая комедия про запретную любовь
     year: 2025
@@ -127,7 +132,7 @@ pieces:
       Признаются ли они?<br>
       Будут ли их бить?<br>
       Насколько это вообще этично — влюбляться в молодых учительниц?<br>
-      
+
       Трогательная пубертано-подростковая комедия, написанная каким-то образом совсем без мата, про любовь и борьбу.
     client: null
     client-link: null
@@ -137,6 +142,7 @@ pieces:
         link: https://vk.com/wall-592673_32688
     button-link: /assets/pieces/Соска.%20Пётр%20Вяткин%202025.docx
     order: 24
+
   - title: Едят ли ведьмы своих внуков?
     subtitle: Страшная комедия для детей и их родителей
     year: 2022
@@ -166,9 +172,9 @@ pieces:
       - name: Театр кукол им. А.К. Брахмана, реж. Алексей Бурдыко
         link: https://vk.com/teatrkukol22?w=wall-215917194_685
     rewards:
-      - name: Победитель в лаборатории ПЬесочница фестиваля Б'ART'O 2022
+      - name: Победитель в лаборатории «ПЬесочница» фестиваля Б'ART'O 2022
         link: https://vk.com/@-207679976-pobediteli-festivalya-barto-2022
-      - name: Шорт-лист конкурса «Маленькая ремарка» 2023
+      - name: Шорт-лист конкурса «Маленькая Ремарка» 2023
         link: https://remarka-drama.ru/plays#2023
       - name: Шорт-лист конкурса «Читаем новую пьесу» 2023
         link: http://teatr-koleso.ru/news/novosti_438.html
@@ -178,6 +184,7 @@ pieces:
         link: https://lubimovka.art/library?festival=2023&program=3
     button-link: /assets/pieces/Едят%20ли%20ведьмы%20своих%20внуков%20Пётр%20Вяткин%202022.docx
     order: 12
+
   - title: Воровать у богатого
     subtitle: Философско-криминальная комедия про кражу со взломом
     year: 2025
@@ -195,8 +202,10 @@ pieces:
     client: null
     client-link: null
     productions: null
+    rewards: null
     button-link: /assets/pieces/Воровать%20у%20богатого.%20Пётр%20Вяткин%202025.docx
     order: 23
+
   - title: Любознательные человечки
     subtitle: Беспросветная комедия про каменный век
     year: 2023
@@ -220,6 +229,7 @@ pieces:
         link: https://www.kolyada-theatre.ru/news/obyavleny-long-list-i-short-list-xxi-mezhdunarodnogo-konkursa-dramaturgov-evraziya
     button-link: /assets/pieces/Любознательные%20человечки%20Пётр%20Вяткин%202023.docx
     order: 14
+
   - title: С людьми внутри
     subtitle: Комедия для двоих о разводе и любви
     year: 2024
@@ -227,14 +237,14 @@ pieces:
     characters: 2
     description: >
       Надя и Рома разводятся. Жизнь прожита, заявление подано, месяц прошёл, настал день «икс» — им нужно вместе прийти в ЗАГС и забрать свидетельство о разводе.<br>
-      Либо нет.<br> 
-      Утро, Рома заехал за Надей, всё серьёзно, он настроен, строг, решение принято, сомнений нет, нужно идти.<br> 
-      Или нет.<br> 
-      Надя собрала свои вещи, готова съехать с Ромкиной комнаты в сталинке, готова освободиться от него, его соседей-друзей, готова порвать со всем Ромкиным, готова начать новую жизнь.<br> 
+      Либо нет.<br>
+      Утро, Рома заехал за Надей, всё серьёзно, он настроен, строг, решение принято, сомнений нет, нужно идти.<br>
+      Или нет.<br>
+      Надя собрала свои вещи, готова съехать с Ромкиной комнаты в сталинке, готова освободиться от него, его соседей-друзей, готова порвать со всем Ромкиным, готова начать новую жизнь.<br>
       Или нет.<br>
 
       Ситуация, конечно, невесёлая, а значит будет весело.
-      Весело понаблюдать за драматической борьбой, за рождением нового из ветхих руин старого в потрёпаной временем аварийной комнате в сталинке.
+      Весело понаблюдать за драматической борьбой, за рождением нового из ветхих руин старого в потрёпанной временем аварийной комнате в сталинке.
       С людьми внутри.
     client: null
     client-link: null
@@ -248,6 +258,7 @@ pieces:
         link: https://vk.com/wall19162621_158757
     button-link: /assets/pieces/С%20людьми%20внутри%20Пётр%20Вяткин%202024.docx
     order: 22
+
   - title: Горилла разорвала чувака в клочья на глазах у работницы дельфинария
     subtitle: Матерная комедия про зверушек
     year: 2018
@@ -265,6 +276,7 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Горилла%20разорвала%20чувака%20Пётр%20Вяткин%202018.docx
     order: 2
+
   - title: Двадцать тысяч льё под водой
     subtitle: Приключенческий спектакль для прослушивания в океанариуме
     year: 2021
@@ -281,6 +293,7 @@ pieces:
     button-text: Послушать в приложении МХТ (бесплатно)
     button-link: https://mobiletheater.io/#:~:text=%D0%A2%D0%90%D0%99%D0%9D%D0%90%20%D0%9D%D0%90%D0%A3%D0%A2%D0%98%D0%9B%D0%A3%D0%A1%D0%90
     order: 9
+
   - title: Троллейбус желаний
     subtitle: Аудиоспектакль для последнего троллейбуса
     year: 2021
@@ -296,6 +309,7 @@ pieces:
     rewards: null
     button-link: null
     order: 10
+
   - title: Сунгирские охотники
     subtitle: Мамонтовая комедия для детей и их родителей
     year: 2023
@@ -322,15 +336,16 @@ pieces:
       - name: Пензенский областной драматический театр им. А. В. Луначарского, реж. Никита Кузин
         link: https://penzateatr.ru/spectacles/default/view/id/138
     rewards:
-      - name: Лонг-лист фестиваля «Маленькая Ремарка» 2024
+      - name: Лонг-лист конкурса «Маленькая Ремарка» 2024
         link: https://remarka-drama.ru/plays#2024
       - name: Лонг-лист конкурса современной драматургии «Молодые люди» 2023
         link: https://www.domaktera.ru/short-i-long-list-konkursa-sovremennoy-dramaturgii-dlya-detey-i-podrostkov-molodye-lyudi..html
     other:
-      - name: Cборник пьес «Молодые люди» 2023
+      - name: Сборник пьес «Молодые люди» 2023
         link: https://vk.com/wall-172051295_369
     button-link: /assets/pieces/Сунгирские%20охотники%20Пётр%20Вяткин%202023.docx
     order: 15
+
   - title: Приятного аппетита, Земляне!
     subtitle: Комедийная монодрама для аудио-гастрономического ивента
     year: 2023
@@ -344,6 +359,7 @@ pieces:
     rewards: null
     button-link: null
     order: 18
+
   - title: Дачный дроид
     subtitle: Комедийная монодрама для опытного актёра и робопса
     year: 2022
@@ -362,12 +378,13 @@ pieces:
     client-link: null
     productions: null
     rewards:
-      - name: Лонг-лист конкурса «Маленькая ремарка» 2023
+      - name: Лонг-лист конкурса «Маленькая Ремарка» 2023
         link: https://vk.com/wall-49351988_680
-      - name: Лонг-лист конкурса драматургии «Исходное событие — XXI Век»
+      - name: Лонг-лист конкурса драматургии «Исходное событие — XXI век»
         link: https://isobytie.tilda.ws/2022#rec532848663
     button-link: /assets/pieces/Дачный%20дроид%20Пётр%20Вяткин%202022.docx
     order: 11
+
   - title: Крокодил-каякер путешественник во времени
     subtitle: Недетская комедия про говорящее пресмыкающееся
     year: 2024
@@ -382,12 +399,14 @@ pieces:
 
       А крокодил-каякер, не останавливаясь ни на секунду, целенаправленно гонит свой каяк по реке Москве: от Серебряного бора до самого центра. Там крокодила ждёт его цель. Его миссия. Его судьба.
 
-      «Крокодил-каякер путешественник во времени» — cлегка придурковатая яркая музыкальная комедия про любовь и несправедливость, с кривой символикой, псевдоисторическими намёками и лёгкой обнажёнкой.
+      «Крокодил-каякер путешественник во времени» — слегка придурковатая яркая музыкальная комедия про любовь и несправедливость, с кривой символикой, псевдоисторическими намёками и лёгкой обнажёнкой.
     client: null
     client-link: null
+    productions: null
     rewards: null
     button-link: /assets/pieces/Крокодил-каякер%20путешественник%20во%20времени%20Пётр%20Вяткин%202024.docx
     order: 21
+
   - title: Туть Господь
     subtitle: Пародийная комедия для атеистов и колеблющихся
     year: 2021
@@ -402,8 +421,9 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Туть%20Господь%20Пётр%20Вяткин%202021.docx
     order: 8
+
   - title: Двадцать третий год
-    subtitle: Пьеса-променад для прогулки по Москве 2023 и 1923 годов.
+    subtitle: Пьеса-променад для прогулки по Москве 2023 и 1923 годов
     year: 2023
     age: 12
     characters: null
@@ -418,6 +438,7 @@ pieces:
     button-text: Послушать в приложении МХТ (бесплатно)
     button-link: https://mobiletheater.io/#:~:text=ДВАДЦАТЬ%20ТРЕТИЙ%20ГОД
     order: 17
+
   - title: Динозавры Москвы и Московской области
     subtitle: Пьеса для теневого спектакля-комикса
     year: 2020
@@ -438,6 +459,7 @@ pieces:
         link: https://mossoveta.ru/about/news/2022/35571/
     button-link: /assets/pieces/Динозавры%20Москвы%20и%20Московской%20области%20Пётр%20Вяткин%202020.docx
     order: 5
+
   - title: Пермь в пермь
     subtitle: Палеокомедия про звероящеров для детей и их родителей
     year: 2024
@@ -472,6 +494,7 @@ pieces:
       Весёлая история про вражду и про дружбу наших предков звероящеров, живших в пригороде Перми аж за 27 миллионов лет до появления первых динозавров.
     client: null
     client-link: null
+    productions: null
     rewards:
       - name: Шорт-лист конкурса драматургов «Евразия» 2026
         link: https://vk.ru/wall-592673_32563
@@ -479,10 +502,11 @@ pieces:
         link: https://www.domaktera.ru/rady-predstavit-vam-short-i-long-list-vi-vserossiyskogo-konkursa-sovremennoy-dramaturgii-dlya-detey.html
       - name: Особо отмеченная на «Любимовке-2024»
         link: https://www.lubimovka.art/news/176
-      - name: Шорт-лист конкурса «Маленькая ремарка» 2025
+      - name: Шорт-лист конкурса «Маленькая Ремарка» 2025
         link: https://remarka-drama.ru/news/sort-list-malenkaia-remarka-2025
-    button-link: /assets/pieces/Пермь в пермь Пётр Вяткин 2024.docx
+    button-link: /assets/pieces/Пермь%20в%20пермь%20Пётр%20Вяткин%202024.docx
     order: 20
+
   - title: Пастельная сцена
     subtitle: Интерактивная комедия про первую любовь
     year: 2022
@@ -500,6 +524,7 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Пастельная%20сцена%20Пётр%20Вяткин%202022.docx
     order: 13
+
   - title: Я перестаю дышать
     subtitle: Трагикомедия про театральных критиков
     year: 2018
@@ -517,6 +542,7 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Я%20перестаю%20дышать%20Пётр%20Вяткин%202018.docx
     order: 1
+
   - title: Волга-матушка
     subtitle: Роуд-драма о любви к семье, родине и котикам
     year: 2019
@@ -535,6 +561,7 @@ pieces:
         link: https://vk.com/wall-3699217_1494
     button-link: /assets/pieces/Волга-матушка%20Пётр%20Вяткин%202019.docx
     order: 3
+
   - title: Орки
     subtitle: Ситком про орков
     year: 2019
@@ -542,7 +569,7 @@ pieces:
     characters: 8
     description: >
       Предупреждение.
-      
+
       В момент написания этой пьесы слово «орки» ещё не вошло в политический пропагандистский язык войны, где орками называют то россиян, то, наоборот, украинцев ораторы с той и другой сторон. При написании этой пьесы автор имел в виду не таких орков. Имелась в виду классика орков, где орк — это освобождение рабочего класса.
 
       Орки. Всегда обезличенные. Злые. Функциональные. Нужны в книгах и фильмах,
@@ -558,6 +585,7 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Орки%20Пётр%20Вяткин%202019.docx
     order: 4
+
   - title: Сдохнуть в Кукляндии
     subtitle: Матерная комедия для театра кукол
     year: 2020
@@ -582,6 +610,7 @@ pieces:
     rewards: null
     button-link: /assets/pieces/Сдохнуть%20в%20Кукляндии%20Пётр%20Вяткин%202020.docx
     order: 6
+
   - title: Тайна старого дома
     subtitle: Волшебная драма для спектакля-бродилки (в двух частях)
     year: 2023
